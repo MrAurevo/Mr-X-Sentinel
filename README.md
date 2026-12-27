@@ -2,7 +2,7 @@
 
 Plateforme Discord unifiée : sécurité, modération, logs, économie, XP, tickets et musique — un seul bot, modules activables par serveur.
 
-**Dépôt :** https://github.com/Mr-Aurevo-X/Mr-X-Sentinel
+**Dépôt :** https://github.com/MrAurevo/Mr-X-Sentinel
 
 **Prérequis :** Node.js **22 LTS** (22.13 ou plus, pas 24+) · pnpm 9.15+ · Docker Desktop (PostgreSQL, Redis, Lavalink)
 
@@ -28,7 +28,7 @@ Pour un bot **allumé en permanence**, il te faut **ton** VPS (machine distante 
 
 ## Statut : corrections ponctuelles
 
-Le développement de **cette** version — dépôt [Mr-Aurevo-X/Mr-X-Sentinel](https://github.com/Mr-Aurevo-X/Mr-X-Sentinel), branche **`main`** (version 2.0.1) — est **terminé** : pas de nouvelle fonctionnalité prévue. Des corrections peuvent encore être publiées sur `main`. Utilisez `main` : la release [v2.0.0](https://github.com/Mr-Aurevo-X/Mr-X-Sentinel/releases/tag/v2.0.0) n’a pas ces corrections. `v1.0.0` est l’ancienne photographie (avant dashboard / ACK / arm).
+Le développement de **cette** version — dépôt [MrAurevo/Mr-X-Sentinel](https://github.com/MrAurevo/Mr-X-Sentinel), branche **`main`** (version 2.0.1) — est **terminé** : pas de nouvelle fonctionnalité prévue. Des corrections peuvent encore être publiées sur `main`. Utilisez `main` : la release [v2.0.0](https://github.com/MrAurevo/Mr-X-Sentinel/releases/tag/v2.0.0) n’a pas ces corrections. `v1.0.0` est l’ancienne photographie (avant dashboard / ACK / arm).
 
 Le dépôt **reste public et disponible** (pas archivé) : code, docs, release, licence. Chacun clone ou fork, crée **son** appli Discord, et fait tourner **son** bot. Il n’y a pas d’instance officielle à inviter.
 
