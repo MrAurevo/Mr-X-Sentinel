@@ -1,6 +1,6 @@
 # Runbook — Mr-X Sentinel (production)
 
-Runbook optionnel pour un déploiement que **tu** héberges : [FakeVPS](https://github.com/Mr-Aurevo-X/FakeVPS) (**local**, pas 24/7) ou **ton** VPS (machine distante, à toi). L’auteur n’héberge pas ton instance.
+Runbook optionnel pour un déploiement que **tu** héberges : [FakeVPS](https://github.com/MrAurevo/FakeVPS) (**local**, pas 24/7) ou **ton** VPS (machine distante, à toi). L’auteur n’héberge pas ton instance.
 
 ## Premier déploiement
 

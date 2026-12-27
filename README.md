@@ -14,7 +14,7 @@ Tu clones, tu crées **ton** application Discord, tu renseignes **ton** `.env`, 
 
 L’auteur n’héberge pas ton instance. Il n’y a pas de bot officiel à inviter.
 
-Même chose en local, avec un cockpit « style VPS » : **[FakeVPS](https://github.com/Mr-Aurevo-X/FakeVPS)** (`http://127.0.0.1:8787`). C’est **de l’hébergement local**, pas du 24/7 : le bot ne tourne que tant que **ta machine** est allumée. Tu y attaches Sentinel comme n’importe quel bot.
+Même chose en local, avec un cockpit « style VPS » : **[FakeVPS](https://github.com/MrAurevo/FakeVPS)** (`http://127.0.0.1:8787`). C’est **de l’hébergement local**, pas du 24/7 : le bot ne tourne que tant que **ta machine** est allumée. Tu y attaches Sentinel comme n’importe quel bot.
 
 Pour un bot **allumé en permanence**, il te faut **ton** VPS (machine distante que tu paies et que tu gères). Guide optionnel : [`docs/DEPLOY_VPS.md`](docs/DEPLOY_VPS.md). Ce n’est pas le produit Sentinel.
 
@@ -107,7 +107,7 @@ https://discord.com/api/oauth2/authorize?client_id=YOUR_CLIENT_ID&permissions=8&
 
 ## Installation
 
-Pour **essayer et configurer** : clone + Docker **sur ta machine** (gratuit). Ce n’est **pas** un hébergement recommandé, ni du 24/7 : PC éteint = bot hors ligne. **[FakeVPS](https://github.com/Mr-Aurevo-X/FakeVPS)** est le même essai local (cockpit style VPS chez toi), pas une machine distante. Pour un bot **allumé en permanence** : [ton propre VPS](#déploiement-optionnel-ton-vps). Ouvre le dossier cloné comme racine de ton éditeur. Après un déplacement de dossier : `pnpm install` puis `pnpm db:generate`.
+Pour **essayer et configurer** : clone + Docker **sur ta machine** (gratuit). Ce n’est **pas** un hébergement recommandé, ni du 24/7 : PC éteint = bot hors ligne. **[FakeVPS](https://github.com/MrAurevo/FakeVPS)** est le même essai local (cockpit style VPS chez toi), pas une machine distante. Pour un bot **allumé en permanence** : [ton propre VPS](#déploiement-optionnel-ton-vps). Ouvre le dossier cloné comme racine de ton éditeur. Après un déplacement de dossier : `pnpm install` puis `pnpm db:generate`.
 
 > ⚠️ Remplis le `.env` **avant** `docker compose up -d` : `docker-compose.yml` refuse de démarrer si `LAVALINK_PASSWORD` est vide.
 
